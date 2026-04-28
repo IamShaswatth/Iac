@@ -1,0 +1,32 @@
+# Terraform
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+*.tfvars
+
+# Secrets / credentials
+*.pem
+*.key
+.env
+.aws/credentials
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Build / deps
+node_modules/
+dist/
+target/
+
+# Logs
+*.log
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Backup files
+*~
