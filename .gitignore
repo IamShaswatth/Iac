@@ -1,8 +1,17 @@
 # Terraform
-terraform.tfstate
-terraform.tfstate.backup
 .terraform/
-*.tfvars
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Variables (ignore only secrets)
+*.auto.tfvars
+terraform.tfvars.json
 
 # Secrets / credentials
 *.pem
